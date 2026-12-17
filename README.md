@@ -12,8 +12,6 @@
 
 <p align="center">
   <a href="https://github.com/Slavvy51/TCL-Backlight-Control-Remote/releases/tag/v1.0">📥 Скачать APK</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="#installation">📖 Установка</a>
 </p>
 
 <h3>О приложении:</h3>
@@ -48,7 +46,7 @@ ___
 
 Совместимость с другими моделями не гарантируется и требует проверки.
 
-## Installation <h3>Установка:</h3>
+<h3>Установка:</h3>
 
 ___
 1. Скачайте последнюю версию APK из раздела Releases.
