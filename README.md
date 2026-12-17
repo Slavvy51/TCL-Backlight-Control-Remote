@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="images/androidtv.png" height="30">
+  <br>
+  <br>
   <img src="images/logo (1).png">
   &nbsp;&nbsp;&nbsp;
   <img src="images/logo (2).png">
@@ -56,3 +59,6 @@ ___
 5. Разрешите отображение поверх других приложений.
 6. Разрешите автоматический запуск приложения через Safety Guard, если такая настройка доступна на вашем телевизоре.
 7. Готово! Используйте **CH+** и **CH−** на пульте для регулировки подсветки.
+<p align="right">
+  <img src="images/android.png">
+</p>
