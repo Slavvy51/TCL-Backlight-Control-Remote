@@ -1,7 +1,6 @@
 <p align="center">
     <img src="images/logo (1).png">
 </p>
-
 <h1 align="center">TCL Backlight Control Remote</h1>
 
 <p align="center">
