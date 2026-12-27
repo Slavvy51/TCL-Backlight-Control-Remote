@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="images/TCL.png" height="25">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/androidtv.png" height="30">
-  <br>
-  <br>
-  <img src="images/logo (1).png">
-  &nbsp;&nbsp;&nbsp;
-  <img src="images/logo (2).png">
+    <img src="images/logo (1).png">
 </p>
 
 <h1 align="center">TCL Backlight Control Remote</h1>
